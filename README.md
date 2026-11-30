@@ -2,22 +2,6 @@
 
 A small collection of experiments.
 
-### [LearningDesk — Knowledge Atlas](https://github.com/zhen01/learningdesk-knowledge-atlas)
-
-[![LearningDesk illustrated interface](https://raw.githubusercontent.com/zhen01/learningdesk-knowledge-atlas/main/docs/atlas-preview.svg)](https://github.com/zhen01/learningdesk-knowledge-atlas)
-
-AI makes information easy to access, but difficult to retain and connect. LearningDesk turns scattered learning materials into a persistent, interconnected knowledge atlas.
-
-`Python` · `SQLite` · `Codex CLI` · `JavaScript`
-
-### [Agentville](https://github.com/zhen01/Agentville)
-
-[![Agentville illustrated headquarters](https://raw.githubusercontent.com/zhen01/Agentville/main/docs/current-interface.svg)](https://github.com/zhen01/Agentville)
-
-Running multiple AI agents is easy; coordinating them is harder. Agentville turns scattered terminal sessions into a visual office with roles, workflows, and shared context.
-
-`Node.js` · `JavaScript` · `SVG` · `Codex CLI`
-
 ### [Virtual Speaker Lab](https://github.com/zhen01/virtual-speaker-lab)
 
 [![Virtual Speaker Lab illustrated interface](https://raw.githubusercontent.com/zhen01/virtual-speaker-lab/main/docs/lab-preview.svg)](https://github.com/zhen01/virtual-speaker-lab)
@@ -26,3 +10,18 @@ What if the headphones you already own could become a virtual listening room? Vi
 
 `JavaScript` · `Web Audio API` · `DSP` · `HRTF` · `Psychoacoustics`
 
+### [LearningDesk — Knowledge Atlas](https://github.com/zhen01/learningdesk-knowledge-atlas)
+
+[![LearningDesk illustrated interface](https://raw.githubusercontent.com/zhen01/learningdesk-knowledge-atlas/main/docs/atlas-preview.svg)](https://github.com/zhen01/learningdesk-knowledge-atlas)
+
+A knowledge atlas that grows with you. LearningDesk incrementally merges source-verified concepts from your reading into a local knowledge graph, then uses diagnostic probes and L0–L5 evidence-based assessments to reveal what you know, what you can apply, and what to learn next.
+
+`Python` · `SQLite` · `Codex CLI` · `Knowledge Graphs` · `Learning Assessment`
+
+### [Agentville](https://github.com/zhen01/Agentville)
+
+[![Agentville illustrated headquarters](https://raw.githubusercontent.com/zhen01/Agentville/main/docs/current-interface.svg)](https://github.com/zhen01/Agentville)
+
+A local observability workspace for concurrent Codex sessions. Agentville connects live process activity, approval requests, role workspaces, and persistent handoff notes; the [coordination roadmap](https://github.com/zhen01/Agentville/blob/main/docs/COORDINATION_ROADMAP.md) takes it toward dependency-aware task management.
+
+`Node.js` · `JavaScript` · `SVG` · `Codex CLI`
