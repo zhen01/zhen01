@@ -18,6 +18,14 @@ A knowledge atlas that grows with you. LearningDesk incrementally merges source-
 
 `Python` · `SQLite` · `Codex CLI` · `Knowledge Graphs` · `Learning Assessment`
 
+### [Curio](https://github.com/zhen01/curio)
+
+[![Curio vineyard illustration](https://raw.githubusercontent.com/zhen01/curio/main/docs/curio-preview.svg)](https://github.com/zhen01/curio)
+
+Why would a wine shop hand me Chablis when I asked for Chardonnay? What does “single” count in a single malt? Curio is my field notebook for questions like these. I follow them into books, then turn what I learn into short, interactive lessons on wine, coffee, rum, and whisky.
+
+`JavaScript` · `SVG` · `Interactive Learning` · `LocalStorage`
+
 ### [Agentville](https://github.com/zhen01/Agentville)
 
 [![Agentville illustrated headquarters](https://raw.githubusercontent.com/zhen01/Agentville/main/docs/current-interface.svg)](https://github.com/zhen01/Agentville)
