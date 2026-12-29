@@ -22,7 +22,7 @@ A knowledge atlas that grows with you. LearningDesk incrementally merges source-
 
 [![Curio vineyard illustration](https://raw.githubusercontent.com/zhen01/curio/main/docs/curio-preview.svg)](https://github.com/zhen01/curio)
 
-Why would a wine shop hand me Chablis when I asked for Chardonnay? What does “single” count in a single malt? Curio is my field notebook for questions like these. I follow them into books, then turn what I learn into short, interactive lessons on wine, coffee, rum, and whisky.
+**An antidote to algorithmic feeds.** I built Curio for the five minutes I’d usually spend scrolling. Why does a bottle of Chardonnay say *Chablis*? What does “single” count in a single malt? I follow questions like these into books and turn them into small, playable lessons. [Go down better rabbit holes.](https://github.com/zhen01/curio)
 
 `JavaScript` · `SVG` · `Interactive Learning` · `LocalStorage`
 
