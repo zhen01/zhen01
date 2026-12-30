@@ -10,19 +10,11 @@ What if the headphones you already own could become a virtual listening room? Vi
 
 `JavaScript` · `Web Audio API` · `DSP` · `HRTF` · `Psychoacoustics`
 
-### [LearningDesk — Knowledge Atlas](https://github.com/zhen01/learningdesk-knowledge-atlas)
-
-[![LearningDesk illustrated interface](https://raw.githubusercontent.com/zhen01/learningdesk-knowledge-atlas/main/docs/atlas-preview.svg)](https://github.com/zhen01/learningdesk-knowledge-atlas)
-
-A knowledge atlas that grows with you. LearningDesk incrementally merges source-verified concepts from your reading into a local knowledge graph, then uses diagnostic probes and L0–L5 evidence-based assessments to reveal what you know, what you can apply, and what to learn next.
-
-`Python` · `SQLite` · `Codex CLI` · `Knowledge Graphs` · `Learning Assessment`
-
 ### [Lineup](https://github.com/zhen01/lineup)
 
-[![Xiaoman surfing at sunset in Otter Bay](https://raw.githubusercontent.com/zhen01/lineup/main/docs/lineup-preview.svg)](https://github.com/zhen01/lineup)
+[![Otter surfing at sunset in Otter Bay](https://raw.githubusercontent.com/zhen01/lineup/main/docs/lineup-preview.svg)](https://github.com/zhen01/lineup)
 
-**What can you learn about surfing when the ocean is too cold?** I built Lineup to practice reading waves between surf trips. Help a little sea otter find the shoulder, paddle into position and decide when to let a wave go. The [surf journal](https://github.com/zhen01/lineup/blob/main/CURRICULUM.md) takes the lessons back to the beach, from choosing a board to linking turns.
+**What can you learn about surfing when the ocean is too cold?** I built Lineup to practice reading waves between surf trips. Help Otter find the shoulder, paddle into position and decide when to let a wave go. The [surf journal](https://github.com/zhen01/lineup/blob/main/CURRICULUM.md) takes the lessons back to the beach, from choosing a board to linking turns.
 
 `TypeScript` · `Phaser` · `Canvas` · `Game-Based Learning`
 
