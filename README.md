@@ -18,6 +18,14 @@ A knowledge atlas that grows with you. LearningDesk incrementally merges source-
 
 `Python` · `SQLite` · `Codex CLI` · `Knowledge Graphs` · `Learning Assessment`
 
+### [Lineup](https://github.com/zhen01/lineup)
+
+[![Xiaoman surfing at sunset in Otter Bay](https://raw.githubusercontent.com/zhen01/lineup/main/docs/lineup-preview.svg)](https://github.com/zhen01/lineup)
+
+**What can you learn about surfing when the ocean is too cold?** I built Lineup to practice reading waves between surf trips. Help a little sea otter find the shoulder, paddle into position and decide when to let a wave go. The [surf journal](https://github.com/zhen01/lineup/blob/main/CURRICULUM.md) takes the lessons back to the beach, from choosing a board to linking turns.
+
+`TypeScript` · `Phaser` · `Canvas` · `Game-Based Learning`
+
 ### [Curio](https://github.com/zhen01/curio)
 
 [![Curio vineyard illustration](https://raw.githubusercontent.com/zhen01/curio/main/docs/curio-preview.svg)](https://github.com/zhen01/curio)
